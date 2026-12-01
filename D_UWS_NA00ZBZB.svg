@@ -8,13 +8,10 @@
       }
 
       .st1 {
-        fill: none;
-        stroke: #000;
-        stroke-width: 11.3px;
+        fill: #039;
       }
     </style>
   </defs>
-  <rect class="st0" y="200" width="500" height="100"/>
-  <rect class="st0" x="200" width="100" height="250"/>
-  <path class="st1" d="M15.1,389.9"/>
+  <rect class="st0" x="200" width="100" height="500"/>
+  <path class="st1" d="M175,500c0-96.6-78.4-175-175-175v-150c179.5,0,325,145.5,325,325H175Z"/>
 </svg>
