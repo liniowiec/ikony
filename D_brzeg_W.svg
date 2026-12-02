@@ -12,13 +12,8 @@
         stroke: #000;
         stroke-width: 11.3px;
       }
-
-      .st2 {
-        fill: #416baf;
-      }
     </style>
   </defs>
   <path class="st1" d="M484.9,110"/>
   <rect class="st0" width="349.5" height="500"/>
-  <rect class="st2" x="150.5" width="200" height="500" transform="translate(501 500) rotate(-180)"/>
 </svg>
