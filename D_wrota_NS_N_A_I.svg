@@ -4,12 +4,14 @@
   <defs>
     <style>
       .st0 {
-        fill: #039;
+        fill: #6281c0;
       }
     </style>
   </defs>
   <rect class="st0" x="200" width="100" height="500"/>
   <path d="M250,365.8"/>
-  <rect x="161" y="242" width="78" height="27" transform="translate(239.24 -66.59) rotate(45)"/>
-  <rect x="261" y="242" width="78" height="27" transform="translate(692.8 224.03) rotate(135)"/>
+  <g>
+    <rect x="113.05" y="229.23" width="120.02" height="41.55" transform="translate(-126.09 195.6) rotate(-45)"/>
+    <rect x="266.93" y="229.23" width="120.02" height="41.55" transform="translate(381.34 657.96) rotate(-135)"/>
+  </g>
 </svg>
